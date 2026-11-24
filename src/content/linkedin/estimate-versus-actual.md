@@ -22,4 +22,4 @@ I wrote up how to run it on your last ten jobs. Link in the comments.
 
 When did you last put a finished job next to its estimate?
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

@@ -4,7 +4,7 @@ slug: data-room-that-answers-first
 description: "A data room that forces a buyer to ask invites doubt. One that answers first builds trust. Here is how to assemble the numbers so diligence confirms, not questions."
 pubDate: 2026-05-26
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "surviving-diligence"
 pillar: 3
@@ -59,4 +59,4 @@ The Sellable-Numbers Scan runs the buyer's read in advance and shows you exactly
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

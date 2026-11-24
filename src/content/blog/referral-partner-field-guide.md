@@ -4,7 +4,7 @@ slug: referral-partner-field-guide
 description: "For advisors, brokers, bankers, and attorneys: the signals that tell you a client's numbers will re-trade in diligence, and when to get ahead of it."
 pubDate: 2026-10-27
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "surviving-diligence"
 pillar: 3
@@ -56,4 +56,4 @@ The Sellable-Numbers Scan is a fast, independent read you can point a client to:
 
 If you run deals and want to protect one, [book a fit call](https://calendly.com/russell-decisive/30min) and tell us the deal. Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

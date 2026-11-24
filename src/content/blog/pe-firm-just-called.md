@@ -4,7 +4,7 @@ slug: pe-firm-just-called
 description: "Unsolicited private-equity interest is flattering and dangerous. The next 90 days test numbers you may not be ready to defend, and the buyer sets the pace."
 pubDate: 2026-09-01
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "exit-clock"
 pillar: 4
@@ -55,4 +55,4 @@ The Worth X-Ray is the fast read to run the day the call comes. Send us three re
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

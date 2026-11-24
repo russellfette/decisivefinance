@@ -4,7 +4,7 @@ slug: stalled-portco-field-guide-for-investors
 description: "For VC operators, LPs, and independent directors: the 12 signals that tell you a Series A or B portco is stalled portco two quarters before the raise stalls, and what to demand when you see them."
 pubDate: 2025-03-17
 updatedDate: 2025-03-17
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "funded-tech"
 pillar: 5

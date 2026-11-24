@@ -4,7 +4,7 @@ slug: six-trap-diagnostic-explained
 description: "Six cognitive traps keep dead decisions funded in stalled portcos. The Six Trap Diagnostic™ scores each one LIVE, LATENT, or NOT PRESENT, with evidence."
 pubDate: 2026-06-11
 updatedDate: 2026-06-11
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "six-traps"
 pillar: 1

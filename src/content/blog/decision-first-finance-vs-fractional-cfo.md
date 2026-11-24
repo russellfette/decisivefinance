@@ -4,7 +4,7 @@ slug: decision-first-finance-vs-fractional-cfo
 description: "A fractional CFO fills a chair. Decision-First Finance makes your numbers worth believing to a buyer. If a sale is on the horizon, the difference is the price."
 pubDate: 2026-06-11
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -58,4 +58,4 @@ The Sellable-Numbers Scan is Decision-First Finance aimed at your exit: in 14 da
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

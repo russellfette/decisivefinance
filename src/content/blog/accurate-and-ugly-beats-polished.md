@@ -4,7 +4,7 @@ slug: accurate-and-ugly-beats-polished
 description: "The instinct before a sale is to make the numbers look good. A buyer's analyst can smell polish he can't verify, and it makes him trust you less. Do the opposite."
 pubDate: 2026-09-22
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -54,4 +54,4 @@ The Sellable-Numbers Scan does the accurate-and-ugly work and puts a dollar figu
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

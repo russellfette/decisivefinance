@@ -4,7 +4,7 @@ slug: inventory-a-buyer-cannot-find
 description: "A balance sheet can carry inventory and prepaid value that is not really there. Here is how a buyer finds roughly $57,600 of it, and what it costs you."
 pubDate: 2026-07-21
 updatedDate: 2026-07-20
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -60,4 +60,4 @@ The Sellable-Numbers Scan checks the balance sheet a buyer will check and dollar
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

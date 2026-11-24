@@ -4,7 +4,7 @@ slug: second-tuesday-of-the-close
 description: "The second Tuesday of the close should produce three things: the forward capital register, the named next call, and the runway truth. Not a variance memo."
 pubDate: 2026-06-30
 updatedDate: 2026-06-30
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "financial-rhythms"
 pillar: 2

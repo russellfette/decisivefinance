@@ -4,7 +4,7 @@ slug: first-decision-review-meeting
 description: "Three decisions, three-path math, resolution in the room. How to run the first Decision Review meeting in sixty minutes without blowing it up."
 pubDate: 2026-06-16
 updatedDate: 2026-06-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "financial-rhythms"
 pillar: 2

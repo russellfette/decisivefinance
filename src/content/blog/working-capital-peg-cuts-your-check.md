@@ -4,7 +4,7 @@ slug: working-capital-peg-cuts-your-check
 description: "A buyer sets a working capital target at signing. Deliver below it at close and your check drops dollar for dollar. Here is how owners lose $450,000."
 pubDate: 2026-07-28
 updatedDate: 2026-07-27
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "surviving-diligence"
 pillar: 3
@@ -57,4 +57,4 @@ The Sellable-Numbers Scan rebuilds the working capital number a buyer will peg y
 
 If that is the term in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

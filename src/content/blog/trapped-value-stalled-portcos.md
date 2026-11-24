@@ -4,7 +4,7 @@ slug: trapped-value-stalled-portcos
 description: "At least 3x the fee in owner-accepted value, in 14 days, or you pay nothing. Typical 5x to 10x. Here is where that money sits and why nobody inside can see it."
 pubDate: 2025-06-11
 updatedDate: 2025-06-11
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "recoverable-value"
 pillar: 5

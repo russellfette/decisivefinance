@@ -4,7 +4,7 @@ slug: revenue-is-not-the-value-story
 description: "Owners tell the revenue story and expect the value to follow. A buyer pays for earnings he can believe, not the top line. Here is why the story has to change."
 pubDate: 2026-05-19
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "worth-more"
 pillar: 2
@@ -58,4 +58,4 @@ The Sellable-Numbers Scan builds the believable-earnings case and dollarizes wha
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

@@ -3,7 +3,7 @@ title: "Estimate versus actual: where the profit on a won job goes"
 slug: estimate-versus-actual
 description: "Most project companies price work at one margin and finish it at another, and the gap never shows up as a line on the P&L. Comparing every closed job's estimate with its actual shows where the profit went and fixes the next bid."
 pubDate: 2026-11-17
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "recoverable-value"
 pillar: 6
@@ -80,4 +80,4 @@ If margin is the question on your desk, [book a fit call](https://calendly.com/r
 
 Decide from the numbers. Prove it in the cash.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

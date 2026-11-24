@@ -4,7 +4,7 @@ slug: nobody-paid-to-make-you-believable
 description: "Your bookkeeper, accountant, and controller all serve something else: the filing, the close, the report. None of them is paid to make your numbers worth believing."
 pubDate: 2026-06-30
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -56,4 +56,4 @@ The Sellable-Numbers Scan does the job that falls in the gap. At least 3x the fe
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

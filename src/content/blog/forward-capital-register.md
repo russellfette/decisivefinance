@@ -4,7 +4,7 @@ slug: forward-capital-register
 description: "A forward capital register is a live list of deployed dollars, each scored against current context, with a defender and a re-decide date attached."
 pubDate: 2026-07-14
 updatedDate: 2026-07-14
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "financial-rhythms"
 pillar: 2

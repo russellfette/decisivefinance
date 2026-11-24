@@ -4,7 +4,7 @@ slug: independent-director-playbook
 description: "Independent directors have an asymmetric seat when a portco starts to drift. Here is the three-move playbook for using it well."
 pubDate: 2025-04-14
 updatedDate: 2025-04-14
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "funded-tech"
 pillar: 5

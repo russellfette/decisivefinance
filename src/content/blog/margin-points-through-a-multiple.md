@@ -4,7 +4,7 @@ slug: margin-points-through-a-multiple
 description: "A point of margin is not a point of value. Run through the multiple, a few points of margin can move the sale price more than a year of revenue growth."
 pubDate: 2026-06-02
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "worth-more"
 pillar: 2
@@ -58,4 +58,4 @@ The Sellable-Numbers Scan finds the margin worth multiplying and dollarizes it t
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

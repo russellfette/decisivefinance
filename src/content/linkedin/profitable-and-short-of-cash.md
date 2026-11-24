@@ -22,4 +22,4 @@ I wrote up how to build a first version in a few hours. Link in the comments.
 
 When did a good month last leave you short on payroll week?
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

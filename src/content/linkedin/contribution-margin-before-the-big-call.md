@@ -22,4 +22,4 @@ I wrote up how to find yours in an afternoon. Link in the comments.
 
 What's the next big call on your desk, and do you know the contribution margin behind it?
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

@@ -4,7 +4,7 @@ slug: revenue-up-profit-down-margin-squeeze
 description: "When revenue grows and profit doesn't, and you can't say exactly why, that's often the first sign your numbers were never built to answer the questions a buyer asks."
 pubDate: 2026-09-15
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "exit-clock"
 pillar: 6
@@ -56,4 +56,4 @@ The Worth X-Ray finds the squeeze fast. Send us three reports, and inside 48 hou
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

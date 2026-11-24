@@ -4,7 +4,7 @@ slug: the-deal-that-almost-died
 description: "A real business, a willing buyer, and a P&L the owner could not stand behind. Here is how a deal nearly collapsed on believability, and what turned it around."
 pubDate: 2026-06-02
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "surviving-diligence"
 pillar: 3
@@ -58,4 +58,4 @@ The Sellable-Numbers Scan runs the read a buyer's analyst would run and dollariz
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

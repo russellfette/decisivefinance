@@ -4,7 +4,7 @@ slug: which-customer-makes-money
 description: "A company-wide average margin hides your losers. Until you can see profit by product and customer, you can't grow the value, because you're feeding the wrong lines."
 pubDate: 2026-09-08
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "worth-more"
 pillar: 6
@@ -61,4 +61,4 @@ The Sellable-Numbers Scan builds that per-line view and dollarizes what it chang
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

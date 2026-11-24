@@ -22,4 +22,4 @@ I wrote up how to build the list in an afternoon. Link in the comments.
 
 Which cost in your company hasn't had a second look since the day it started?
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

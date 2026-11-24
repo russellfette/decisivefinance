@@ -4,7 +4,7 @@ slug: how-the-stalled-raise-happens
 description: "Stalled raises almost never fail at the partner meeting. They fail at a specific sequence of soft signals 120 days earlier. Here is the anatomy of the stall and the 30-day move that reverses it."
 pubDate: 2025-03-03
 updatedDate: 2025-03-03
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "funded-tech"
 pillar: 5

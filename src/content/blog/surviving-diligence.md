@@ -4,7 +4,7 @@ slug: surviving-diligence
 description: "Most broken deals don't break on price. They break when a buyer stops trusting the numbers. Here are the five findings that re-trade a deal, and how to clear them first."
 pubDate: 2026-05-19
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "surviving-diligence"
 pillar: 3
@@ -62,4 +62,4 @@ The Sellable-Numbers Scan is built to surface exactly this. In 14 days, in dolla
 
 If you're an owner, [book a fit call](https://calendly.com/russell-decisive/30min). If you run deals and want to talk about protecting a specific one, [book the same call](https://calendly.com/russell-decisive/30min) and tell us the deal. Thirty minutes either way. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

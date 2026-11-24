@@ -4,7 +4,7 @@ slug: six-traps-a-buyer-prices
 description: "Value doesn't get trapped by accident. It gets trapped by six decision patterns, and a buyer discounts every one he finds. Here's the diagnostic, read through a buyer's eyes."
 pubDate: 2026-08-18
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -55,4 +55,4 @@ That scoring runs inside the Sellable-Numbers Scan. In 14 days, in dollars, we s
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

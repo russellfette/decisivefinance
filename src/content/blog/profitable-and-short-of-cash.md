@@ -3,7 +3,7 @@ title: "Profitable and short of cash: the 13-week view that sees it coming"
 slug: profitable-and-short-of-cash
 description: "A growing company can post its best year and still scramble to make payroll. The profit is real; it is sitting in receivables, inventory and payments the P&L never shows. A 13-week cash forecast shows the squeeze before it arrives."
 pubDate: 2026-11-03
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "recoverable-value"
 pillar: 6
@@ -79,4 +79,4 @@ If cash is the question on your desk, [book a fit call](https://calendly.com/rus
 
 Decide from the numbers. Prove it in the cash.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

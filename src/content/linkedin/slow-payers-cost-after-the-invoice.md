@@ -24,4 +24,4 @@ I wrote up how to run it. Link in the comments.
 
 Which of your customers would you least like to ask to pay on time?
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

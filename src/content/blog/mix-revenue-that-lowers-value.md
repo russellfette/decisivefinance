@@ -4,7 +4,7 @@ slug: mix-revenue-that-lowers-value
 description: "Not all revenue is worth the same. Grow through your lowest-margin lines and you can raise the top line while lowering what the company is worth. A buyer pays for the mix."
 pubDate: 2026-10-27
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "worth-more"
 pillar: 2
@@ -54,4 +54,4 @@ The Sellable-Numbers Scan reads your mix the way a buyer will and dollarizes wha
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

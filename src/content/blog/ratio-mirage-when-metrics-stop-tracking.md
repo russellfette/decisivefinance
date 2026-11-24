@@ -4,7 +4,7 @@ slug: ratio-mirage-when-metrics-stop-tracking
 description: "Gross margin, LTV/CAC, net revenue retention, all inside acceptable bands, all uninterpretable. Here is how the ratio mirage forms and how to break it in 14 days."
 pubDate: 2025-12-30
 updatedDate: 2025-12-30
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "profit-paradox"
 pillar: 1

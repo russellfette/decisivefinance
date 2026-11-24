@@ -4,7 +4,7 @@ slug: price-off-todays-cost
 description: "The line still priced on last year's cost is bleeding, and nobody decided to let it. Repricing to real, current cost is one of the fastest ways to grow value."
 pubDate: 2026-05-26
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "worth-more"
 pillar: 6
@@ -58,4 +58,4 @@ The Sellable-Numbers Scan rebuilds cost at today's inputs and dollarizes the rep
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

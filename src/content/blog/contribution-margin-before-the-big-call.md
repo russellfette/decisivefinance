@@ -3,7 +3,7 @@ title: "Know your contribution margin before the next big call"
 slug: contribution-margin-before-the-big-call
 description: "The hire, the big contract, the price change: each one is a bet on contribution margin, and most owners place it without knowing theirs. Here is how to find the number and decide from it."
 pubDate: 2026-11-10
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "worth-more"
 pillar: 6
@@ -70,4 +70,4 @@ If that is the question on your desk, [book a fit call](https://calendly.com/rus
 
 Decide from the numbers. Prove it in the cash.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

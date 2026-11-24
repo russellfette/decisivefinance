@@ -4,7 +4,7 @@ slug: diagnostic-vs-annual-audit
 description: "The annual audit looks at what happened. A Diagnostic looks at what's about to happen: five categories of recoverable value, surfaced in 14 days."
 pubDate: 2026-05-05
 updatedDate: 2026-05-05
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "recoverable-value"
 pillar: 2

@@ -4,7 +4,7 @@ slug: sell-side-qoe-prep
 description: "A buyer's QoE is built to find reasons to pay less. Sell-side prep runs the same exam on your side first. Here's what the seller controls, and what it's worth."
 pubDate: 2026-10-06
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "surviving-diligence"
 pillar: 3
@@ -55,4 +55,4 @@ The Sellable-Numbers Scan is the fast, dollarized front end of that prep: in 14 
 
 If you're an owner, [book a fit call](https://calendly.com/russell-decisive/30min). If you run deals and want to get a client ready, [book the same call](https://calendly.com/russell-decisive/30min) and tell us the deal. Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

@@ -4,7 +4,7 @@ slug: close-speed-signals-control
 description: "How fast you close the month is a signal a buyer reads as control. Books that land 30 days late say the business is not managed. Here is how to get to 10."
 pubDate: 2026-05-12
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "surviving-diligence"
 pillar: 3
@@ -59,4 +59,4 @@ The Sellable-Numbers Scan measures your close and what a slow one is costing you
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

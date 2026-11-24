@@ -4,7 +4,7 @@ slug: stalled-portco
 description: "A funded-tech company 18 months past the raise looks alive on the cap table and stalled in the forecast. Here are the Six Trap Diagnostic™, the three paths out, and the recoverable value the Diagnostic guarantees in 14 days."
 pubDate: 2025-02-10
 updatedDate: 2025-02-10
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "funded-tech"
 pillar: 5

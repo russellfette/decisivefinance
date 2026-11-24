@@ -4,7 +4,7 @@ slug: the-exit-clock
 description: "Owners think the sale clock starts when they decide to sell. It starts when the numbers are believable. Every month you wait moves the sale date a month."
 pubDate: 2026-05-26
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "exit-clock"
 pillar: 4
@@ -60,4 +60,4 @@ That fast read is what the Worth X-Ray is for. Send us three reports, and inside
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense. Because every month you wait moves the sale date a month, and the owners who get their number are the ones who started early.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

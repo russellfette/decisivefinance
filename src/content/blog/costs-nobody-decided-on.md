@@ -3,7 +3,7 @@ title: "The costs nobody decided on: where overhead goes in a growing company"
 slug: costs-nobody-decided-on
 description: "Overhead in a growing company rarely jumps. It creeps, one renewal, one contractor, one vendor price at a time, and nobody ever decides on the total. Here is how to find the lines that grew without a decision and re-decide them."
 pubDate: 2026-11-10
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "recoverable-value"
 pillar: 6
@@ -78,4 +78,4 @@ If margin is the question on your desk, [book a fit call](https://calendly.com/r
 
 Decide from the numbers. Prove it in the cash.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

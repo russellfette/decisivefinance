@@ -4,7 +4,7 @@ slug: when-the-clock-actually-starts
 description: "A buyer wants twelve believable months behind you. So the clock on your sale does not start when you decide to sell. It starts when your numbers are true."
 pubDate: 2026-06-02
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "exit-clock"
 pillar: 4
@@ -58,4 +58,4 @@ The Sellable-Numbers Scan tells you how far your numbers are from true and what 
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

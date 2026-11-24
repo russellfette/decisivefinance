@@ -4,7 +4,7 @@ slug: one-page-decision-slide-for-boards
 description: "Five lines, one page, one decision. The Decision Slide is the single most useful artifact a board can receive in a growth-stage company. Here is the template and how it runs."
 pubDate: 2025-12-23
 updatedDate: 2025-12-23
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "funded-tech"
 pillar: 5

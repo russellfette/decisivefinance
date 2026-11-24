@@ -4,7 +4,7 @@ slug: revenue-real-still-couldnt-trust-it
 description: "Every sale was real, and the owner still could not trust his top line. When revenue is recognized inconsistently, a buyer knocks it off even when it is earned."
 pubDate: 2026-06-16
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -58,4 +58,4 @@ The Sellable-Numbers Scan tests whether your top line would survive a buyer's re
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

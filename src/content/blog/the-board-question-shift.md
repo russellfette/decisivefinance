@@ -4,7 +4,7 @@ slug: the-board-question-shift
 description: "When your board stops asking sharp operating questions and starts asking gentle orientation ones, your company has already been diagnosed. Here is what the shift looks like and how to respond."
 pubDate: 2025-02-17
 updatedDate: 2025-02-17
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "funded-tech"
 pillar: 5

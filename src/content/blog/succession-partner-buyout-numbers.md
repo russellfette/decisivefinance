@@ -4,7 +4,7 @@ slug: succession-partner-buyout-numbers
 description: "A partner exit or a succession forces a valuation on an internal deadline. The number you land on sets precedent for everything after. Start the numbers early."
 pubDate: 2026-11-17
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "exit-clock"
 pillar: 4
@@ -54,4 +54,4 @@ The Worth X-Ray gives you a fast, neutral read to ground the conversation. Send 
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

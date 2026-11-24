@@ -4,7 +4,7 @@ slug: four-triggers-that-start-the-clock
 description: "A sale, a PE approach, a succession, a partner exit. The moment one forms, every weakness in your numbers turns from annoyance into priced risk. Here is why."
 pubDate: 2026-06-09
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "exit-clock"
 pillar: 4
@@ -64,4 +64,4 @@ The Sellable-Numbers Scan shows you where a trigger would catch you exposed and 
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

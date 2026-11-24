@@ -4,7 +4,7 @@ slug: waiting-for-numbers-not-the-market
 description: "Owners tell themselves they're waiting for the right market to sell. Usually they're waiting for numbers they'd be willing to hand a stranger. That's a fixable problem."
 pubDate: 2026-08-18
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "exit-clock"
 pillar: 4
@@ -54,4 +54,4 @@ The Worth X-Ray is the fastest way to replace the story with the facts. Send us 
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

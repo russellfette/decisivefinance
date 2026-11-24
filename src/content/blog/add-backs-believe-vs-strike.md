@@ -4,7 +4,7 @@ slug: add-backs-believe-vs-strike
 description: "Owners pad the add-back schedule to lift earnings. A buyer strikes half of it on sight and trusts you less. Here's what survives and what doesn't."
 pubDate: 2026-09-15
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -63,4 +63,4 @@ The Sellable-Numbers Scan builds the defensible version and dollarizes the gap b
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

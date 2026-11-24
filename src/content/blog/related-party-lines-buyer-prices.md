@@ -4,7 +4,7 @@ slug: related-party-lines-buyer-prices
 description: "Every related-party line is a haircut until it's documented at market. Below-market rent of $120,000 a year costs $600,000 of value at a 5x multiple."
 pubDate: 2026-12-01
 updatedDate: 2026-08-24
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -67,4 +67,4 @@ The Sellable-Numbers Scan runs that read on your side, in dollars, before a buye
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

@@ -4,7 +4,7 @@ slug: exclusivity-window-buyers-clock
 description: "Signing an LOI hands the calendar to the buyer for 60 to 90 days. On a $24M enterprise value, buying a 30-day extension costs about $1,200,000."
 pubDate: 2026-11-24
 updatedDate: 2026-08-17
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "exit-clock"
 pillar: 4
@@ -75,4 +75,4 @@ If you own the company and an LOI is anywhere on the horizon, [book a fit call](
 
 Decide from the numbers. Prove it in the cash.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

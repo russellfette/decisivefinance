@@ -4,7 +4,7 @@ slug: why-retrospective-finance-fails-growth-stage
 description: "Close the books, build the deck, walk the variance, repeat. Here is why that cadence breaks a Series A or Series B company and what to install instead."
 pubDate: 2026-01-06
 updatedDate: 2026-01-06
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "system-of-decision"
 pillar: 2

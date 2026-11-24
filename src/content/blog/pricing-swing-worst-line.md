@@ -4,7 +4,7 @@ slug: pricing-swing-worst-line
 description: "Pricing is the fastest value lever and the one owners underuse most. A single line priced against a drifted cost can be worth a seven-figure swing a year."
 pubDate: 2026-10-20
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "worth-more"
 pillar: 2
@@ -57,4 +57,4 @@ The Sellable-Numbers Scan finds the mispriced lines and dollarizes the swing. Th
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

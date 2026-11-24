@@ -4,7 +4,7 @@ slug: the-cfo-mirage
 description: "A competent CFO in a stalled portco can look like a performing CFO for two quarters before the mismatch shows up. Here is how to spot the mirage and what to do about it."
 pubDate: 2026-02-03
 updatedDate: 2026-02-03
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "system-of-decision"
 pillar: 1

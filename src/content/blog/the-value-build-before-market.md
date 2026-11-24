@@ -4,7 +4,7 @@ slug: the-value-build-before-market
 description: "The value you get at a sale is built in the two to three years before it, not negotiated at the end. Here's what a 12-to-24-month value build actually does."
 pubDate: 2026-11-03
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "worth-more"
 pillar: 2
@@ -54,4 +54,4 @@ The Sellable-Numbers Scan is where the build starts: it finds the value and doll
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

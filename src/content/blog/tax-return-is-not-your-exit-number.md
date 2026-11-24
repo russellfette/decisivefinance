@@ -4,7 +4,7 @@ slug: tax-return-is-not-your-exit-number
 description: "A calendar-year return filed on the September extension describes a year that ended nine months earlier. On a $20M company that gap is worth $1,860,000."
 pubDate: 2026-12-15
 updatedDate: 2026-09-08
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "exit-clock"
 pillar: 4
@@ -68,4 +68,4 @@ The Sellable-Numbers Scan builds the accrual view and the tax-to-accrual bridge,
 
 If your most recent finished number is a return, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

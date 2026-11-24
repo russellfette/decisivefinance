@@ -4,7 +4,7 @@ slug: what-gps-should-ask-next-board-meeting
 description: "Three questions, in order, that take a drifting board meeting and restore operating posture inside forty-five minutes. With the expected answers and the follow-ups."
 pubDate: 2025-03-31
 updatedDate: 2025-03-31
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "funded-tech"
 pillar: 5

@@ -4,7 +4,7 @@ slug: anatomy-of-a-record-month
 description: "A single wrong cost entry, about $364,000 of it, made a losing month look like the best one ever. Here is how a buyer finds that, and what it costs you."
 pubDate: 2026-07-14
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -60,4 +60,4 @@ The Sellable-Numbers Scan finds the entries and swings a buyer would question an
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

@@ -4,7 +4,7 @@ slug: customer-concentration-multiple
 description: "When one customer is 40% of revenue, a buyer sees risk and prices it in. Reducing concentration before a sale is often worth more than the revenue it costs."
 pubDate: 2026-09-22
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "worth-more"
 pillar: 2
@@ -56,4 +56,4 @@ The Sellable-Numbers Scan measures your concentration the way a buyer will and d
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

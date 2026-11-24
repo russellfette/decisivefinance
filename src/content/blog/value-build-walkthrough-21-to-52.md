@@ -4,7 +4,7 @@ slug: value-build-walkthrough-21-to-52
 description: "A redacted walkthrough of one manufacturer's value build: the bad month that was a loss, the mispriced line, and the path from a banker's $25M to $35M to a modeled $52M."
 pubDate: 2026-11-10
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "case-study"
 topicCluster: "worth-more"
 pillar: 2
@@ -62,4 +62,4 @@ The Sellable-Numbers Scan is where a build like this starts, with the value foun
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

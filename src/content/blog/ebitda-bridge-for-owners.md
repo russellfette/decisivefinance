@@ -4,7 +4,7 @@ slug: ebitda-bridge-for-owners
 description: "A buyer does not pay on your net income. He pays on normalized EBITDA. Here is how the bridge is built, what survives it, and how to control your own number."
 pubDate: 2026-05-05
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "surviving-diligence"
 pillar: 3
@@ -59,4 +59,4 @@ The Sellable-Numbers Scan builds your normalized EBITDA bridge the way a buyer w
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

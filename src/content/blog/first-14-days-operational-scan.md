@@ -4,7 +4,7 @@ slug: first-14-days-operational-scan
 description: "Day-by-day, inside the 14-day Diagnostic scan backed by one guarantee: at least 3x the fee in owner-accepted value, in 14 days, or you pay nothing. What gets touched, what does not, and what the client actually sees by the end of week two."
 pubDate: 2026-01-27
 updatedDate: 2026-01-27
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "financial-rhythms"
 pillar: 2

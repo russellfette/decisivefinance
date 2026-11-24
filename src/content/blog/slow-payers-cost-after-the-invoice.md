@@ -3,7 +3,7 @@ title: "The customers who pay you last: what slow payers cost after the invoice"
 slug: slow-payers-cost-after-the-invoice
 description: "A customer who pays in 80 days on 30 day terms costs more than the margin report shows. The money tied up, the line of credit carrying it and the hours spent chasing it are a cost to serve that customer. Here is how to put a number on it and decide what to do."
 pubDate: 2026-12-22
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "recoverable-value"
 pillar: 6
@@ -82,4 +82,4 @@ If cash is the question in front of you, [book a fit call](https://calendly.com/
 
 Decide from the numbers. Prove it in the cash.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

@@ -8,7 +8,7 @@ const blog = defineCollection({
     description: z.string(),
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
-    author: z.string().default('Russell Fette'),
+    author: z.string().default('Russ Fette'),
     postType: z.enum(['field-note', 'case-study', 'framework']).default('field-note'),
     topicCluster: z.string().optional(),
     ctaVariant: z.string().optional(),

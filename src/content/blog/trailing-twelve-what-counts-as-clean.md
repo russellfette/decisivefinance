@@ -4,7 +4,7 @@ slug: trailing-twelve-what-counts-as-clean
 description: "A buyer pays for a trailing twelve months he can believe. Clean doesn't mean pretty. It means true, current, consistent, and reconstructable. Here's the standard."
 pubDate: 2026-10-13
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "surviving-diligence"
 pillar: 3
@@ -54,4 +54,4 @@ The Sellable-Numbers Scan tells you, in 14 days, how clean your trailing twelve 
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

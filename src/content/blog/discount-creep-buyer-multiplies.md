@@ -4,7 +4,7 @@ slug: discount-creep-buyer-multiplies
 description: "Three points of discounting on a $20M company is $600,000 of earnings, and a buyer multiplies the loss. Here is how to find it and price it in dollars."
 pubDate: 2026-08-04
 updatedDate: 2026-08-03
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "worth-more"
 pillar: 2
@@ -58,4 +58,4 @@ The Sellable-Numbers Scan rebuilds realized price along with the rest of the buy
 
 If you suspect the gap is there, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

@@ -4,7 +4,7 @@ slug: worth-more-before-you-sell
 description: "The years before a sale are when a company's value is made or left on the table. Here are the five levers that move both numbers in the sale-price equation."
 pubDate: 2026-05-12
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "worth-more"
 pillar: 2
@@ -63,4 +63,4 @@ That is what the Sellable-Numbers Scan is built to find. In 14 days, in dollars,
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense. A more valuable company and the numbers to prove it is the whole job.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

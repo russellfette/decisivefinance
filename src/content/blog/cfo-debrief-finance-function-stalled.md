@@ -4,7 +4,7 @@ slug: cfo-debrief-finance-function-stalled
 description: "If every answer describes reporting, your finance function has stalled with you. Five debrief questions to run with your finance lead this week."
 pubDate: 2026-05-19
 updatedDate: 2026-05-19
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "system-of-decision"
 pillar: 2

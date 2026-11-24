@@ -4,7 +4,7 @@ slug: cutoff-testing-moves-your-best-quarter
 description: "Diligence tests when revenue was earned, not when it was booked. A $900,000 shift out of your best quarter takes $270,000 of EBITDA with it."
 pubDate: 2026-09-29
 updatedDate: 2026-08-10
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "surviving-diligence"
 pillar: 3
@@ -71,4 +71,4 @@ If you own the company, [book a fit call](https://calendly.com/russell-decisive/
 
 Decide from the numbers. Prove it in the cash.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

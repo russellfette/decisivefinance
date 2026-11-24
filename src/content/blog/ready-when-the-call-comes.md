@@ -4,7 +4,7 @@ slug: ready-when-the-call-comes
 description: "Approaches do not wait for you to be ready. The owner with believable numbers negotiates from strength. The one with stale books negotiates from apology."
 pubDate: 2026-05-12
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "exit-clock"
 pillar: 4
@@ -64,4 +64,4 @@ The Sellable-Numbers Scan gets you ready before the call and tells you your defe
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

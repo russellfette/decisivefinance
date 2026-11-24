@@ -4,7 +4,7 @@ slug: count-backward-from-your-sale-date
 description: "Pick the year you want to sell, subtract the twelve believable months a buyer needs, then subtract the time to make the numbers true. The start date is usually now."
 pubDate: 2026-05-19
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "exit-clock"
 pillar: 4
@@ -61,4 +61,4 @@ The Sellable-Numbers Scan tells you how long your numbers need and builds the ba
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

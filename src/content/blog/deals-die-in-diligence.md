@@ -4,7 +4,7 @@ slug: deals-die-in-diligence
 description: "Most deals that collapse do not fail on the business. They fail on believability, when a buyer stops trusting the numbers. Here is what actually kills them."
 pubDate: 2026-06-09
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "surviving-diligence"
 pillar: 3
@@ -59,4 +59,4 @@ The Sellable-Numbers Scan shows you what diligence would question first and doll
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

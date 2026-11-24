@@ -4,7 +4,7 @@ slug: fix-margin-where-it-lives
 description: "Spread a margin push across the whole business and it disappears. One or two lines usually hold most of the gap. Concentrate there, and the value follows."
 pubDate: 2026-05-12
 updatedDate: 2026-07-16
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "worth-more"
 pillar: 6
@@ -63,4 +63,4 @@ The Sellable-Numbers Scan finds the one or two lines holding your margin gap and
 
 If that is the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

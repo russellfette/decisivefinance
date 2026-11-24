@@ -4,7 +4,7 @@ slug: trap-stack-inventory
 description: "The Six Traps rarely run solo; they stack and compound. Six live-tests, one per trap, and a score that says when drift has become a stalled portco."
 pubDate: 2026-06-02
 updatedDate: 2026-06-02
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "six-traps"
 pillar: 1

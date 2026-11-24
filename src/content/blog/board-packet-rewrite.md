@@ -4,7 +4,7 @@ slug: board-packet-rewrite
 description: "Three sections to cut, four to add. The standard growth-stage board packet is retrospective theater. Here is the rewrite that makes the board useful."
 pubDate: 2025-05-12
 updatedDate: 2025-05-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "funded-tech"
 pillar: 5

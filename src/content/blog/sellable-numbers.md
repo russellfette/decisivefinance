@@ -4,7 +4,7 @@ slug: sellable-numbers
 description: "Buyers don't walk over messy numbers. They discount them. Here's what a buyer re-prices, and how to fix it before you go to market."
 pubDate: 2026-05-05
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -93,4 +93,4 @@ That's exactly what the Sellable-Numbers Scan is built to show. In 14 days, in d
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense. If the shape fits, we'll talk about the Scan. If it doesn't, you'll know inside the first call.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

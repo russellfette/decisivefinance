@@ -4,7 +4,7 @@ slug: three-word-internal-memo-gtm
 description: "The memo is three words: stop selling that. Why three words force the GTM call a 30-slide review avoids, and how to run the exercise this quarter."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "system-of-decision"
 pillar: 1

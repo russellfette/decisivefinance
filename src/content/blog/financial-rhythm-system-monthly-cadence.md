@@ -4,7 +4,7 @@ slug: financial-rhythm-system-monthly-cadence
 description: "Believable numbers and a growing value don't hold on their own. The Financial Rhythm System is the weekly, monthly, quarterly cadence that keeps them true through the run to a sale."
 pubDate: 2026-01-20
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "worth-more"
 pillar: 2
@@ -53,4 +53,4 @@ The Sellable-Numbers Scan is where the rhythm starts, with the value found and d
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

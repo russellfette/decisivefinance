@@ -5,13 +5,14 @@ const CALENDLY = 'https://calendly.com/russell-decisive/30min';
 
 const team = [
   {
-    name: 'Russell Fette',
+    name: 'Russ Fette',
+    alternateName: ['Russell Fette', 'R. Russell Fette'],
     slug: 'russell-fette',
     title: 'Founder, Chief Financial Officer',
     photo: '/team/russell-fette.jpg',
     sameAs: ['https://www.linkedin.com/in/russellfette'],
     alumniOf: 'Whitman College',
-    body: 'Russell Fette runs Decisive Finance and created the Financial Rhythm System™, the operating cadence that shows owners where their profit actually comes from, and holds up when a buyer checks. Two decades of finance leadership across Microsoft, JPMorgan Chase, and operating companies at every stage. As CFO and Head of Growth at Pathwright he drove 40% year-over-year platform growth and a 4x expansion in net income margin without outside capital. That is where Decision-First Finance took shape. BA in Economics from Whitman College (Phi Beta Kappa).',
+    body: 'Russ (Russell) Fette runs Decisive Finance and created the Financial Rhythm System™, the operating cadence that shows owners where their profit actually comes from, and holds up when a buyer checks. Two decades of finance leadership across Microsoft, JPMorgan Chase, and operating companies at every stage. As CFO and Head of Growth at Pathwright he drove 40% year-over-year platform growth and a 4x expansion in net income margin without outside capital. That is where Decision-First Finance took shape. BA in Economics from Whitman College (Phi Beta Kappa).',
   },
   {
     name: 'Christopher Koo',
@@ -46,6 +47,7 @@ const peopleJsonLd = {
     url: `https://decisive.finance/about#${m.slug}`,
     ...(m.photo ? { image: `https://decisive.finance${m.photo}` } : {}),
     ...(m.sameAs.length ? { sameAs: m.sameAs } : {}),
+    ...(m.alternateName ? { alternateName: m.alternateName } : {}),
     ...(m.alumniOf ? { alumniOf: { '@type': 'CollegeOrUniversity', name: m.alumniOf } } : {}),
     description: m.body.split('. ')[0] + '.',
   })),
@@ -96,7 +98,7 @@ const peopleJsonLd = {
         <p class="lede">The decisions weren't wrong. You made them on the only numbers you had, and those numbers were never built to decide from.</p>
         <p>We don't audit the past. We make the next call defensible. Everyone who touches your books is paid to serve something else: the filing, the close, the report. Nobody is paid to build the view you decide from. That is a different job, and it is the one we do.</p>
         <ul class="pillars">
-          <li><strong>Russell</strong> runs diagnosis and the Three-Path recommendation. He is in every Diagnostic from the Forward Capital Report forward.</li>
+          <li><strong>Russ</strong> runs diagnosis and the Three-Path recommendation. He is in every Diagnostic from the Forward Capital Report forward.</li>
           <li><strong>Christopher</strong> runs the forecast and the Decision Package. He owns the output the owner walks into every major negotiation with.</li>
           <li><strong>Payal</strong> runs the dollarization, the reconciliation, and the register. She is the reason the numbers hold up when anyone pushes on them.</li>
         </ul>

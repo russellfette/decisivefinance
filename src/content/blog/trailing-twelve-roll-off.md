@@ -4,7 +4,7 @@ slug: trailing-twelve-roll-off
 description: "Every month, one month drops out of the twelve a buyer prices. When a record month rolls off, a $30M manufacturer can lose $1,320,000 of enterprise value."
 pubDate: 2026-12-08
 updatedDate: 2026-08-31
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "exit-clock"
 pillar: 4
@@ -77,4 +77,4 @@ If you own the company and a sale is anywhere in the next three years, [book a f
 
 Decide from the numbers. Prove it in the cash.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

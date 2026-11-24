@@ -4,7 +4,7 @@ slug: owner-dependence-discount
 description: "If every real decision runs through you, a buyer isn't buying a company, he's buying a job. Here's how owner-dependence shows up in the numbers and cuts the price."
 pubDate: 2026-10-06
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "field-note"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -55,4 +55,4 @@ The Sellable-Numbers Scan flags owner-dependence and dollarizes the discount it'
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*

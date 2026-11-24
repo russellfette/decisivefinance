@@ -4,7 +4,7 @@ slug: decision-first-finance
 description: "Decision-First Finance is the method that turns books built to record into numbers you can decide from, and that a buyer can believe. Here's what it is and why it matters at exit."
 pubDate: 2026-01-13
 updatedDate: 2026-07-12
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "sellable-numbers"
 pillar: 1
@@ -60,4 +60,4 @@ The Sellable-Numbers Scan is the method applied to your exit, in dollars, in 14 
 
 If that's the question in front of you, [book a fit call](https://calendly.com/russell-decisive/30min). Thirty minutes. You leave with at least one named action, and we both know whether working together makes sense.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*
