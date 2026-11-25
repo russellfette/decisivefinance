@@ -3,7 +3,7 @@ title: "Capacity before headcount: the math behind the next hire"
 slug: capacity-before-the-next-hire
 description: "Most growth plans add people in a straight line with revenue. Payroll moves in steps, and some teams can carry a lot more revenue as they stand while others are already at the wall. Here is how to find out which before you commit to the seat."
 pubDate: 2026-12-29
-author: "Russell Fette"
+author: "Russ Fette"
 postType: "framework"
 topicCluster: "recoverable-value"
 pillar: 6
@@ -81,4 +81,4 @@ If the next hire is the question in front of you, [book a fit call](https://cale
 
 Decide from the numbers. Prove it in the cash.
 
-*Russell Fette · Decisive Finance · Creator of the Financial Rhythm System™*
+*Russ Fette · Decisive Finance · Creator of the Financial Rhythm System™*
