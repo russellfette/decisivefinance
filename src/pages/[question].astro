@@ -1,0 +1,64 @@
+---
+// Eight single-question pages for search and AI answers (OA inbox entry 59,
+// Phrase Book v3.13 section 3i). Copy lives in src/data/question-pages.ts.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import QuestionClose from '../components/QuestionClose.astro';
+import { questionPages, type QuestionPage } from '../data/question-pages';
+
+export function getStaticPaths() {
+  return questionPages.map((page) => ({ params: { question: page.slug }, props: { page } }));
+}
+
+const { page } = Astro.props as { page: QuestionPage };
+const tierHref = page.prong === 'running' ? '/diagnostic' : '/scan';
+const eyebrow = page.prong === 'running' ? 'Running it' : 'Selling it';
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: page.h1,
+      acceptedAnswer: { '@type': 'Answer', text: page.answer },
+    },
+  ],
+};
+
+const title = `${page.h1} | Decisive Finance`;
+const description = page.answer;
+---
+
+<BaseLayout title={title} description={description}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />
+  <header class="hero q-hero">
+    <div class="hero-inner">
+      <span class="eyebrow">{eyebrow}</span>
+      <h1>{page.h1}</h1>
+      <p class="hero-subhead q-answer">{page.answer}{page.answerMore && ` ${page.answerMore}`}</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="container-narrow">
+        {page.body.map((para) => (
+          <p class="q-para">
+            {para.lead && <strong>{para.lead} </strong>}
+            <Fragment set:html={para.html} />
+          </p>
+        ))}
+        {page.source && <p class="q-source">{page.source}</p>}
+        {page.proof && <div class="delay-callout">{page.proof}</div>}
+      </div>
+    </div>
+  </section>
+
+  <QuestionClose ctaResult={page.ctaResult} tierHref={tierHref} transaction={page.prong === 'selling'} />
+</BaseLayout>
+
+<style>
+  .q-hero { padding-bottom: 80px; }
+  .q-para { font-size: 18px; line-height: 1.6; max-width: 760px; }
+  .q-source { font-size: 14px; color: var(--muted); }
+</style>

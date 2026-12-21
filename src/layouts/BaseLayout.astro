@@ -123,6 +123,11 @@ const orgJsonLd = {
     <script type="application/ld+json" set:html={JSON.stringify(orgJsonLd)} />
 
     <slot name="head" />
+
+    <!-- AI referral tagging (2026-12-21): when a visit starts from an AI assistant, booking links
+         carry utm_medium=ai_referral and the assistant as utm_source, so Calendly records the source
+         on the booking. Nothing is stored beyond this browser tab's session. -->
+    <script is:inline>(function(){try{var h={'chatgpt.com':'chatgpt','chat.openai.com':'chatgpt','perplexity.ai':'perplexity','www.perplexity.ai':'perplexity','gemini.google.com':'gemini','copilot.microsoft.com':'copilot','claude.ai':'claude'};var k='df_ai_src',s=sessionStorage.getItem(k);if(!s&&document.referrer){var r=new URL(document.referrer).hostname;if(h[r]){s=h[r];sessionStorage.setItem(k,s)}}if(!s)return;var tag=function(u){var x=new URL(u,location.href);if(x.hostname!=='calendly.com'||x.searchParams.get('utm_medium'))return u;x.searchParams.set('utm_source',s);x.searchParams.set('utm_medium','ai_referral');x.searchParams.set('utm_campaign','site');return x.toString()};var run=function(){document.querySelectorAll('a[href*="calendly.com/"]').forEach(function(a){a.href=tag(a.href)});document.querySelectorAll('[data-url*="calendly.com/"]').forEach(function(e){e.setAttribute('data-url',tag(e.getAttribute('data-url')))})};document.readyState==='loading'?document.addEventListener('DOMContentLoaded',run):run()}catch(e){}})();</script>
     <script is:inline>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){document.documentElement.classList.add('js-reveal')}</script>
   </head>
   <body>

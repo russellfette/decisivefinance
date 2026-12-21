@@ -24,6 +24,18 @@ For owners who are not selling, the same numbers are costing them every month. R
 - [Margin by customer check](https://decisive.finance/margin-check): enter revenue and direct cost for your top 10 customers and see which ones pay you and which cost you. Runs in the browser; nothing is stored.
 - [Perspectives](https://decisive.finance/perspectives): field notes and frameworks from inside the engagements.
 
+## Owner questions
+
+- [Revenue is up. Why isn't profit?](https://decisive.finance/revenue-up-profit-flat): Usually because some customers and products cost more to serve than they pay, and growth hides it until cash gets tight. Your books report profit in total; they don't show margin by customer after the cost to serve, which is where the gap sits.
+- [Which of my customers actually make money?](https://decisive.finance/which-customers-make-money): The ones whose margin stays positive after everything it costs to serve them: discounts, freight, rework, support time and payment terms. Revenue says who is big.
+- [When does a company our size need CFO-level help?](https://decisive.finance/when-you-need-cfo-help): When a decision on the table is bigger than your numbers can answer: a price, a hire, an expansion, a bank renewal, a sale or a succession. We work with owner-led companies from $5M to $50M in revenue, where those calls carry real money and the books still only report what happened.
+- [Will we have the cash we need?](https://decisive.finance/cash-next-13-weeks): Forecast it week by week for the next 13 weeks, and check it every week against a minimum-cash floor. A monthly profit and loss statement can show a profit while the bank balance falls, because it doesn't show when customers pay and when bills come due.
+- [What should I fix in my numbers before a sale?](https://decisive.finance/fix-before-a-sale): Fix what a buyer will test first: earnings they can believe, add-backs you can support, margin by customer, and a company that runs without you in the middle of it. Accurate and ugly beats polished and untrustworthy.
+- [What will a buyer take off my price in diligence?](https://decisive.finance/what-diligence-finds): Whatever they can't believe: add-backs without support, earnings that depend on the owner, a few customers carrying too much of the revenue, and a working capital number that comes in short at close. Some of it lowers the multiple; some comes straight off the price at closing.
+- [How long does it take to get ready to sell?](https://decisive.finance/how-long-to-get-ready): Plan on 12 to 24 months from true numbers to market. The trailing-twelve clock doesn't start until the numbers are true.
+- [A buyer just called. What should I do first?](https://decisive.finance/a-buyer-called): Before you react to a number, know two things: what your numbers will show when the buyer checks them, and what the price leaves you after escrow, debt and deal costs. Both change how you answer the call.
+- [CFO work for owner-led companies in Greater Seattle.](https://decisive.finance/seattle): Decisive Finance is based in Seattle and works with owner-led companies with $5M to $50M in revenue across Greater Seattle. Kickoff and the Day 14 readout happen at your table; the weeks between run on your books and a weekly call.
+
 ## Fit
 
 For founders and owners of operating companies, $5M to $50M in revenue, especially EOS and Vistage companies, manufacturing, consumer products, professional services, and construction. Not for companies under $5M in revenue, anyone who wants a promised sale price or a buyer found, or anyone shopping for bookkeeping.
