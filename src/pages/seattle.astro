@@ -1,0 +1,60 @@
+---
+// Greater Seattle page (OA inbox entry 59, Phrase Book v3.13 section 3i).
+// Copy verbatim from OA's approved deck. No client named.
+// Schema: ProfessionalService with areaServed Greater Seattle until the Google
+// Business Profile exists; then LocalBusiness (OA handoff 2026-12-21, item 3).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import QuestionClose from '../components/QuestionClose.astro';
+
+const answer =
+  'Decisive Finance is based in Seattle and works with owner-led companies with $5M to $50M in revenue across Greater Seattle. Kickoff and the Day 14 readout happen at your table; the weeks between run on your books and a weekly call.';
+
+const localJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'Decisive Finance',
+  url: 'https://decisive.finance/seattle',
+  description: answer,
+  areaServed: { '@type': 'Place', name: 'Greater Seattle' },
+  founder: {
+    '@type': 'Person',
+    name: 'Russ Fette',
+    alternateName: ['Russell Fette', 'R. Russell Fette'],
+    jobTitle: 'Founder',
+    sameAs: 'https://linkedin.com/in/russellfette',
+  },
+};
+
+const title = 'CFO work for owner-led companies in Greater Seattle | Decisive Finance';
+---
+
+<BaseLayout title={title} description={answer}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(localJsonLd)} />
+  <header class="hero q-hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Greater Seattle</span>
+      <h1>CFO work for owner-led companies in Greater Seattle.</h1>
+      <p class="hero-subhead">{answer}</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="container-narrow">
+        <p class="q-para">
+          <strong>Running it.</strong> Revenue's up. Profit isn't. And your numbers can't tell you why. The <a href="/diagnostic">Decision Diagnostic</a> shows you, in 14 days, which customers and products actually make money, where the recoverable cash and margin sit, and what to decide first.
+        </p>
+        <p class="q-para">
+          <strong>Selling it.</strong> You can't sell a company on numbers you don't trust yourself. The <a href="/scan">Sellable-Numbers Scan</a> shows you your company the way a buyer will, in dollars, in 14 days. We don't sell companies, find buyers or promise a sale price or a multiple.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <QuestionClose ctaResult="at least one named action" tierHref="/how-it-works" />
+</BaseLayout>
+
+<style>
+  .q-hero { padding-bottom: 80px; }
+  .q-para { font-size: 18px; line-height: 1.6; max-width: 760px; }
+</style>

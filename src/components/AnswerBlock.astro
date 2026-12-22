@@ -1,0 +1,21 @@
+---
+// Answer block under the existing H1 of /diagnostic and /scan
+// (OA inbox entry 59, Phrase Book v3.13 section 3i, placement D1 option b).
+interface Props { heading: string; }
+const { heading } = Astro.props;
+---
+
+<section class="answer-block">
+  <div class="container">
+    <div class="container-narrow">
+      <h2>{heading}</h2>
+      <slot />
+    </div>
+  </div>
+</section>
+
+<style>
+  .answer-block { padding-top: 70px; padding-bottom: 70px; border-bottom: 1px solid var(--hairline); }
+  .answer-block h2 { font-size: clamp(28px, 3.2vw, 38px); margin-bottom: 20px; }
+  .answer-block :global(p) { font-size: 18px; line-height: 1.6; max-width: 760px; }
+</style>
